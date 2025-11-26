@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2 style="text-align:center;">Admin Panel</h2>
+
+<div class="form-container">
+    <h3>Add Product</h3>
+
+    <input id="name" type="text" placeholder="Product Name">
+    <input id="price" type="number" placeholder="Price">
+    <input id="category" type="text" placeholder="Category">
+    <input id="image" type="text" placeholder="Image URL">
+
+    <button onclick="saveProduct()">Save Product</button>
+</div>
+
+<script>
+function saveProduct() {
+    let newProduct = {
+        id: Date.now(),
+        name: document.getElementById("name").value,
+        price: document.getElementById("price").value,
+        category: document.getElementById("category").value,
+        image: document.getElementById("image").value
+    };
+
+    alert("Product saved! (Note: To actually update products.json, you need a backend server.)");
+}
+</script>
+
+</body>
+</html>

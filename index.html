@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyStore - Online Shopping</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f3f4f6; }
+        header { background: #a1b1cc; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { margin: 0; }
+        .search-bar input {
+            width: 300px; padding: 8px; border-radius: 4px; border: none;
+        }
+        nav { background: #009f48; padding: 10px; }
+        nav a { color: white; margin-right: 15px; text-decoration: none; }
+        .banner { background: url('banner.jpg') center/cover no-repeat; height: 250px; }
+        .products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding: 20px; }
+        .product-card {
+            background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%; height: 180px; object-fit: contain;
+        }
+        .product-card button {
+            background: hwb(130 1% 28%); color: white; padding: 10px; border: none; width: 100%;
+            border-radius: 5px; cursor: pointer; margin-top: 10px;
+        }
+        footer { background: #3a4455; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>MStore</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for products…">
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Electronics</a>
+        <a href="#">Home & Kitchen</a>
+        <a href="#">Sports</a>
+        <a href="#">Groceries</a>
+        <a href="#">Deals</a>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="banner"></div>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+        <div class="product-card">
+            <img src="product1.jpg" alt="Item">
+            <h3>Wireless Headphones</h3>
+            <p>R899.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="product2.jpg" alt="Item">
+            <h3>Smart Watch</h3>
+            <p>R699.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="product3.jpg" alt="Item">
+            <h3>Bluetooth Speaker</h3>
+            <p>R499.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="product4.jpg" alt="Item">
+            <h3>Gaming Mouse</h3>
+            <p>R299.00</p>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 MStore. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

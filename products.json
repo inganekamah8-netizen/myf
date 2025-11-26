@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 899,
+        "category": "electronics",
+        "image": "images/headphones.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Smart Watch",
+        "price": 699,
+        "category": "electronics",
+        "image": "images/watch.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Blender",
+        "price": 499,
+        "category": "home",
+        "image": "images/blender.jpg"
+    }
+]
